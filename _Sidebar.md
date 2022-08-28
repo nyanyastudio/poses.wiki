@@ -1,0 +1,1 @@
+[Moving weapons freely](https://nyanya.studio/anamnesis-weapons-and-invisible-models/)
